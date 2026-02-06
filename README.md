@@ -1,3 +1,6 @@
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=raissalouisy&show_icons=true&theme=dracula)
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/streak?username=raissalouisy&theme=dracula)
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=raissalouisy&layout=compact&theme=dracula)
 ## Hi there 👋
 
 <!--
